@@ -42,3 +42,12 @@ def test_lettre_et_apercu():
 
 def test_sante(client):
     assert client.get("/health").json() == {"status": "ok", "db": True}
+
+
+@pytest.mark.parametrize("modele", ["classique", "ats", "nord_americain", "etat_civil"])
+def test_les_deux_points_suivent_la_langue_du_cv(modele):
+    from app.services.document_service import rendre_cv_html
+
+    cv = {"nom": "A", "competences": [{"categorie": "Outils", "elements": ["Jira"]}]}
+    assert "Outils&nbsp;:</b>" in rendre_cv_html({**cv, "langue": "fr"}, modele)
+    assert "Outils:</b>" in rendre_cv_html({**cv, "langue": "en"}, modele)

@@ -8,10 +8,13 @@ Ce guide explique comment utiliser le service, puis comment le faire tourner en 
 1. **Créer un compte** : remplissez le formulaire et cochez la case des conditions.
 2. **Confirmer l'email** : ouvrez le lien reçu. Sans cela, l'import de CV et la génération restent bloqués.
 3. **Mon profil** : importez votre CV (PDF de moins de 5 Mo, avec du texte sélectionnable, pas un scan),
-   puis corrigez les informations si besoin.
-4. **Nouvelle candidature** : collez le texte de l'offre ou son lien. Apply évalue la compatibilité et
-   pose quelques questions : vos réponses rendent la lettre plus personnelle.
-5. **Générer** : choisissez le modèle de CV (classique, moderne ou ATS) et la langue des documents.
+   puis corrigez les informations si besoin. Photo et état civil sont facultatifs : ils ne servent que
+   dans les pays où le CV les montre, ne sont jamais envoyés à l'IA et se suppriment à tout moment.
+4. **Nouvelle candidature** : collez le texte de l'offre ou son lien. Apply évalue la compatibilité,
+   reconnaît le pays du poste et pose quelques questions : vos réponses rendent la lettre plus personnelle.
+5. **Générer** : vérifiez le pays visé, puis choisissez le modèle de CV (classique, moderne, ATS,
+   nord-américain, ou photo et état civil) et la langue des documents. Le modèle conseillé pour le pays
+   est présélectionné ; avec le modèle « Photo et état civil », cochez ce qui doit figurer sur le CV.
 6. **Télécharger** le CV et la lettre en PDF. Relisez-les avant de les envoyer.
 7. **Historique** : retrouvez vos candidatures et vos documents.
 8. **Abonnement** : suivez votre consommation du mois et passez au plan Pro.

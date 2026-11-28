@@ -24,6 +24,6 @@ h2 { font-size: 11pt; text-transform: uppercase; border-bottom: 1pt solid #000; 
   {% if f.details %}<div>{{ f.details }}</div>{% endif %}
 </div>{% endfor %}{% endif %}
 {% if d.competences %}<h2>{{ d.labels.competences }}</h2>
-{% for g in d.competences %}<p>{% if g.categorie %}<b>{{ g.categorie }}:</b> {% endif %}{{ g.elements | join(", ") }}</p>{% endfor %}{% endif %}
+{% for g in d.competences %}<p>{% if g.categorie %}<b>{{ g.categorie }}{% if (d.langue or 'fr')[:2] == 'fr' %}&nbsp;:{% else %}:{% endif %}</b> {% endif %}{{ g.elements | join(", ") }}</p>{% endfor %}{% endif %}
 {% if d.langues %}<h2>{{ d.labels.langues }}</h2><p>{{ d.langues | join(", ") }}</p>{% endif %}
 </body></html>

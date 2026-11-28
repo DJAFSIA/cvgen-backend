@@ -23,7 +23,7 @@ h2 { font-size: 10.6pt; text-transform: uppercase; letter-spacing: 1pt; border-b
 </header>
 {% if d.resume %}<h2>{{ d.labels.resume }}</h2><p>{{ d.resume }}</p>{% endif %}
 {% if d.competences %}<h2>{{ d.labels.competences }}</h2><div class="skills">
-{% for g in d.competences %}<p>{% if g.categorie %}<b>{{ g.categorie }}:</b> {% endif %}{{ g.elements | join(", ") }}</p>{% endfor %}</div>{% endif %}
+{% for g in d.competences %}<p>{% if g.categorie %}<b>{{ g.categorie }}{% if (d.langue or 'fr')[:2] == 'fr' %}&nbsp;:{% else %}:{% endif %}</b> {% endif %}{{ g.elements | join(", ") }}</p>{% endfor %}</div>{% endif %}
 {% if d.experiences %}<h2>{{ d.labels.experience }}</h2>
 {% for e in d.experiences %}<div class="exp">
   <div class="row"><span class="ent">{{ e.entreprise }}{% if e.lieu %}, {{ e.lieu }}{% endif %}</span><span class="date">{{ e.date }}</span></div>
