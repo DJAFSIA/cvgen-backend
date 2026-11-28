@@ -77,7 +77,7 @@ Sur le service → **Environment** :
 - [ ] `/health` répond `ok`
 - [ ] Inscription : l'email de confirmation arrive (regardez aussi les spams), le lien fonctionne
 - [ ] Mot de passe oublié : l'email arrive, le lien fonctionne une seule fois
-- [ ] Import d'un CV PDF, analyse d'une offre, génération, téléchargement des 3 modèles en PDF
+- [ ] Import d'un CV PDF, analyse d'une offre, génération, téléchargement des 5 modèles en PDF
 - [ ] Quota : la 4e génération d'un compte gratuit affiche « limite du mois »
 - [ ] Le site s'affiche correctement sur téléphone
 
